@@ -1,0 +1,1 @@
+import AnomaDEX from './anoma-dex/page'; export default function Page(){ return <AnomaDEX/> }
